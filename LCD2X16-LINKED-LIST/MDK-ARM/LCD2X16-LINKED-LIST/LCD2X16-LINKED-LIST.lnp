@@ -1,0 +1,28 @@
+--cpu=Cortex-M4.fp.sp
+"lcd2x16-linked-list\startup_stm32f407xx.o"
+"lcd2x16-linked-list\list.o"
+"lcd2x16-linked-list\node.o"
+"lcd2x16-linked-list\stm_my_lcd16x2.o"
+"lcd2x16-linked-list\main.o"
+"lcd2x16-linked-list\stm32f4xx_it.o"
+"lcd2x16-linked-list\stm32f4xx_hal_msp.o"
+"lcd2x16-linked-list\stm32f4xx_hal_tim.o"
+"lcd2x16-linked-list\stm32f4xx_hal_tim_ex.o"
+"lcd2x16-linked-list\stm32f4xx_hal_rcc.o"
+"lcd2x16-linked-list\stm32f4xx_hal_rcc_ex.o"
+"lcd2x16-linked-list\stm32f4xx_hal_flash.o"
+"lcd2x16-linked-list\stm32f4xx_hal_flash_ex.o"
+"lcd2x16-linked-list\stm32f4xx_hal_flash_ramfunc.o"
+"lcd2x16-linked-list\stm32f4xx_hal_gpio.o"
+"lcd2x16-linked-list\stm32f4xx_hal_dma_ex.o"
+"lcd2x16-linked-list\stm32f4xx_hal_dma.o"
+"lcd2x16-linked-list\stm32f4xx_hal_pwr.o"
+"lcd2x16-linked-list\stm32f4xx_hal_pwr_ex.o"
+"lcd2x16-linked-list\stm32f4xx_hal_cortex.o"
+"lcd2x16-linked-list\stm32f4xx_hal.o"
+"lcd2x16-linked-list\stm32f4xx_hal_exti.o"
+"lcd2x16-linked-list\system_stm32f4xx.o"
+--strict --scatter "LCD2X16-LINKED-LIST\LCD2X16-LINKED-LIST.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "LCD2X16-LINKED-LIST.map" -o LCD2X16-LINKED-LIST\LCD2X16-LINKED-LIST.axf

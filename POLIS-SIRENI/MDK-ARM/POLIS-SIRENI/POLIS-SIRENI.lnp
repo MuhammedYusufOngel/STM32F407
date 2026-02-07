@@ -1,0 +1,25 @@
+--cpu=Cortex-M4.fp.sp
+"polis-sireni\startup_stm32f407xx.o"
+"polis-sireni\main.o"
+"polis-sireni\stm32f4xx_it.o"
+"polis-sireni\stm32f4xx_hal_msp.o"
+"polis-sireni\stm32f4xx_hal_tim.o"
+"polis-sireni\stm32f4xx_hal_tim_ex.o"
+"polis-sireni\stm32f4xx_hal_rcc.o"
+"polis-sireni\stm32f4xx_hal_rcc_ex.o"
+"polis-sireni\stm32f4xx_hal_flash.o"
+"polis-sireni\stm32f4xx_hal_flash_ex.o"
+"polis-sireni\stm32f4xx_hal_flash_ramfunc.o"
+"polis-sireni\stm32f4xx_hal_gpio.o"
+"polis-sireni\stm32f4xx_hal_dma_ex.o"
+"polis-sireni\stm32f4xx_hal_dma.o"
+"polis-sireni\stm32f4xx_hal_pwr.o"
+"polis-sireni\stm32f4xx_hal_pwr_ex.o"
+"polis-sireni\stm32f4xx_hal_cortex.o"
+"polis-sireni\stm32f4xx_hal.o"
+"polis-sireni\stm32f4xx_hal_exti.o"
+"polis-sireni\system_stm32f4xx.o"
+--strict --scatter "POLIS-SIRENI\POLIS-SIRENI.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "POLIS-SIRENI.map" -o POLIS-SIRENI\POLIS-SIRENI.axf

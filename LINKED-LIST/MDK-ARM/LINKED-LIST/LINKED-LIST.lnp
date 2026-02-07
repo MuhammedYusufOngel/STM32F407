@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp.sp
+"linked-list\startup_stm32f407xx.o"
+"linked-list\main.o"
+"linked-list\stm32f4xx_it.o"
+"linked-list\stm32f4xx_hal_msp.o"
+"linked-list\list.o"
+"linked-list\node.o"
+"linked-list\stm32f4xx_hal_tim.o"
+"linked-list\stm32f4xx_hal_tim_ex.o"
+"linked-list\stm32f4xx_hal_rcc.o"
+"linked-list\stm32f4xx_hal_rcc_ex.o"
+"linked-list\stm32f4xx_hal_flash.o"
+"linked-list\stm32f4xx_hal_flash_ex.o"
+"linked-list\stm32f4xx_hal_flash_ramfunc.o"
+"linked-list\stm32f4xx_hal_gpio.o"
+"linked-list\stm32f4xx_hal_dma_ex.o"
+"linked-list\stm32f4xx_hal_dma.o"
+"linked-list\stm32f4xx_hal_pwr.o"
+"linked-list\stm32f4xx_hal_pwr_ex.o"
+"linked-list\stm32f4xx_hal_cortex.o"
+"linked-list\stm32f4xx_hal.o"
+"linked-list\stm32f4xx_hal_exti.o"
+"linked-list\system_stm32f4xx.o"
+--strict --scatter "LINKED-LIST\LINKED-LIST.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "LINKED-LIST.map" -o LINKED-LIST\LINKED-LIST.axf
